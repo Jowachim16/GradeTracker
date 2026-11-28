@@ -192,5 +192,5 @@ Note: These are example screenshots of what you see on the program.
 
 ---
 
-**Project name:** GTrack – Semester Grade Tracking System  
+**Project name:** GradeTracker – Semester Grade Tracking System  
 **Application type:** Java console application
