@@ -1,6 +1,6 @@
-# GTrack – Semester Grade Tracking System
+# GRADEWISE – Semester Grade Tracking System
 
-GTrack is a Java-based, menu-driven semester grade tracker that runs in a terminal. It lets a student record assessment scores, configure the percentage weight of each course component, view a running grade report, adjust the grade transmutation table, and estimate the average needed on remaining assessments to reach a target grade point.
+GRADEWISE is a Java-based, menu-driven semester grade tracker that runs in a terminal. It lets a student record assessment scores, configure the percentage weight of each course component, view a running grade report, adjust the grade transmutation table, and estimate the average needed on remaining assessments to reach a target grade point.
 
 ## Project Description
 
@@ -192,5 +192,5 @@ Note: These are example screenshots of what you see on the program.
 
 ---
 
-**Project name:** GradeTracker – Semester Grade Tracking System  
+**Project name:** GRADEWISE – Semester Grade Tracking System  
 **Application type:** Java console application
