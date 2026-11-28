@@ -51,7 +51,7 @@ public class GradeTracker {
 
     private static void printBanner() {
         System.out.println("============================================================");
-        System.out.println("   G T R A C K  -  SEMESTER GRADE TRACKING SYSTEM");
+        System.out.println(" G R A D E T R A C K E R -  SEMESTER GRADE TRACKING SYSTEM");
         System.out.println("   scale: 1.00 (highest) -> 3.00 (lowest passing) -> 5.00");
         System.out.println("============================================================");
     }
